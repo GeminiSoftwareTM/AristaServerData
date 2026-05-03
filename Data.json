@@ -1,0 +1,16 @@
+{
+"min-console-version": "1.0.0",
+"admins": [
+    {
+     "name": "Twig",
+     "user-id": "F11FF07F6E028B08"
+    },
+    {
+     "name": "Object",
+     "user-id": "69B87228EC7FF7F2"
+   }
+  ],
+  "super-admins": [
+    "Object"
+  ]
+}
